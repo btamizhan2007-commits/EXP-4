@@ -76,22 +76,20 @@ contract DeFiLending {
 # Expected Output:
 Users can deposit ETH and earn interest.
 
-
 Users can borrow ETH by providing collateral.
 
-
 If collateral < 150% of borrowed amount, liquidators can seize the collateral.
-
-
 
 # High-Level Overview:
 Teaches key DeFi concepts: lending, borrowing, collateral, liquidation.
 
-
 Introduces risk management: overcollateralization and liquidation.
 
-
 Directly related to DeFi protocols like Aave and Compound.
+# Output: 
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/8b794dea-9836-48cc-9ace-8f1b759354a9" />
+
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/2e3eba08-13a3-44cf-9428-79c190350703" />
 
 # RESULT : 
-
+Thus decentralized lending protocol where users can deposit assets to earn interest and borrow assets by providing collateral is executed successfully.
